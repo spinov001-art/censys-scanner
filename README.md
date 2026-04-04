@@ -31,4 +31,4 @@ Get your API key at [search.censys.io](https://search.censys.io/register)
 - [virustotal-scanner](https://github.com/spinov001-art/virustotal-scanner) — 70+ AV engines
 - [hibp-password-checker](https://github.com/spinov001-art/hibp-password-checker) — Breach checker
 
-📖 [Full Tutorial](https://dev.to/0012303/censys-has-a-free-api-the-shodan-alternative-for-internet-wide-scanning-19pa) | 🔗 [More Tools](https://spinov001-art.github.io/)
+📖 [Full Tutorial](https://dev.to/0012303/censys-has-a-free-api-the-shodan-alternative-for-internet-wide-scanning-19pa) | 🔗 📧 **spinov001@gmail.com** — custom quote in 2 hours
